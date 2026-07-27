@@ -44,3 +44,6 @@ next-env.d.ts
 dados.md
 appnixon-*.json
 *.xlsx
+
+# supabase CLI cache
+supabase/.temp/
